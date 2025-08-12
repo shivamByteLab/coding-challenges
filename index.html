@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Challenges</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Coding Challenges</h1>
+            <p>Progressive challenges to level up your skills!</p>
+        </div>
+        
+        <div class="challenge-selector">
+            <div class="language-card active" id="js-card">
+                <h3>🌐 JavaScript</h3>
+                <p>Web Development</p>
+            </div>
+            <div class="language-card" id="python-card">
+                <h3>🐍 Python</h3>
+                <p>General Coding</p>
+            </div>
+        </div>
+        
+        <div class="challenge-area">
+            <div class="challenge-header">
+                <h2 id="challenge-title">Challenge 1: Button Click Counter</h2>
+                <span class="difficulty easy" id="difficulty-badge">Easy</span>
+            </div>
+            
+            <div class="challenge-description" id="challenge-description">
+                <strong>Goal:</strong> Create a simple webpage with a button that counts clicks.
+                <br><br>
+                <strong>Requirements:</strong>
+                <ul>
+                    <li>Create an HTML button with text "Click me!"</li>
+                    <li>Add a div to display the count (start at 0)</li>
+                    <li>Each click should increase counter by 1</li>
+                    <li>Style it to look nice!</li>
+                </ul>
+            </div>
+            
+            <div class="code-area">
+                <textarea id="code-input" placeholder="Write your code here..."></textarea>
+            </div>
+            
+            <div class="buttons">
+                <button class="btn-primary" id="test-btn">✅ Test Code</button>
+                <button class="btn-secondary" id="hint-btn">💡 Get Hint</button>
+                <button class="btn-warning" id="solution-btn">🔍 Show Solution</button>
+                <button class="btn-success" id="next-btn">➡️ Next Challenge</button>
+            </div>
+            
+            <div class="hint hidden" id="hint-area">
+                <strong>💡 Hint:</strong> 
+                <span id="hint-text">Use document.getElementById() to get elements and addEventListener for clicks!</span>
+            </div>
+            
+            <div class="solution hidden" id="solution-area">
+                <h4>📝 Solution:</h4>
+                <pre id="solution-code"></pre>
+            </div>
+            
+            <div class="result hidden" id="result-area"></div>
+            
+            <div class="progress">
+                <p>Progress: <span id="current-challenge">1</span> of <span id="total-challenges">6</span></p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

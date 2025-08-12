@@ -1,0 +1,20 @@
+export const elements = {
+    jsCard: document.getElementById('js-card'),
+    pythonCard: document.getElementById('python-card'),
+    challengeTitle: document.getElementById('challenge-title'),
+    difficultyBadge: document.getElementById('difficulty-badge'),
+    challengeDescription: document.getElementById('challenge-description'),
+    codeInput: document.getElementById('code-input'),
+    hintArea: document.getElementById('hint-area'),
+    hintText: document.getElementById('hint-text'),
+    solutionArea: document.getElementById('solution-area'),
+    solutionCode: document.getElementById('solution-code'),
+    resultArea: document.getElementById('result-area'),
+    currentChallengeSpan: document.getElementById('current-challenge'),
+    totalChallengesSpan: document.getElementById('total-challenges'),
+    progressFill: document.getElementById('progress-fill'),
+    testBtn: document.getElementById('test-btn'),
+    hintBtn: document.getElementById('hint-btn'),
+    solutionBtn: document.getElementById('solution-btn'),
+    nextBtn: document.getElementById('next-btn')
+};
